@@ -1,0 +1,2 @@
+BOT_TOKEN = ""
+ETHERSCAN_API_KEY = ""
